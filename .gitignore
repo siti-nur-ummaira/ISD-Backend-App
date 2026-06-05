@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+venv_2/
+.env/
+env/
+
+# Testing caches
+.pytest_cache/
+
+# IDE files
+.vscode/
+.idea/
